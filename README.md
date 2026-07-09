@@ -1,17 +1,17 @@
 <div align="center">
-  <a href="https://github.com/karthikmudunuri/eldoraui">
+  <a href="https://github.com/inamu3174-droid/Portfolio-by-Inam.git">
 
 
  <img src="https://github.com/user-attachments/assets/d00f15e8-cc1a-47a6-b99f-885156a55fc3" alt="Logo" width="60" height="60">
   </a>
-  <h1 align="center">Eldora UI</h1>
+  <h1 align="center">Inam UI</h1>
   <p align="center">
    open-source animated components built with React, Typescript, Tailwind CSS, and Framer Motion.
 100% open-source, and customizable.
   </p>
   <p>
     
-   <a href="https://www.eldoraui.site/">Visit site</a>
+   <a href="https://https://github.com/inamu3174-droid/Portfolio-by-Inam.git/">Visit site</a>
     ·
     <a href="https://github.com/karthikmudunuri/eldoraui/issues">Report Bug</a>
     ·
